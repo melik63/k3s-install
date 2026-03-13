@@ -1,0 +1,22 @@
+---
+galaxy_info:
+  author: melik63
+  description: "Role for install K3S"
+  company: "your company"
+  license: "MIT"
+  min_ansible_version: "2.9"
+  
+  platforms:
+    - name: EL
+      versions:
+        - 7
+        - 8
+        - 9
+  
+  galaxy_tags:
+    - centos
+    - packages
+    - system
+    - security
+
+dependencies: []
